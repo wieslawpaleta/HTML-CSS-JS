@@ -37,3 +37,52 @@
     from { transform: rotateX(0deg) rotateY(0deg);}
     to   { transform: rotateX(360deg) rotateY(360deg);}
 }
+
+:root {
+  --card-width: 200px;
+  --card-height: 200px;
+  --total-items: 6;
+  --radius: 173px;
+}
+
+.container-carousel {
+  width: var(--card-width);
+  height: var(--card-height);
+  margin: 80px auto;
+  perspective: 1000px;
+}
+
+.carousel {
+  width: 50%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: spin-carousel 20s infinite linear;
+}
+
+.card {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(to bottom, red, yellow);
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transform: 
+    rotateY(calc(var(--index) * (360deg / var(--total-items)))) 
+    translateZ(var(--radius));
+}
+
+@keyframes spin-carousel {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+.carousel:hover {
+  animation-play-state: paused;
+}
