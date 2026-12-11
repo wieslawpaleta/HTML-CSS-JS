@@ -1,0 +1,631 @@
+/* W3schools css
+CSS Introduction, Syntax, Selectors, Grouping Selectors, Universal Selector, Selectors Code Challenge,
+ How To Add CSS, How To Add Internal CSS, Multiple Style Sheets & Cascading Order, How To Code Challenge,
+Comments, Errors, Colors, RGB and RGBA Colors, HEX and HEXA Colors, HSL and HSLA Colors, Colors Code Challenge,
+Backgrounds, Background Image, Background Image Repeat, Background Attachment, Background Shorthand
+Backgrounds Code Challenge, Borders, Border Width, Border Color, Border Sides, Shorthand Border Property,
+Rounded Borders, Borders Code Challenge, Margins, Margin Collapse, Margins Code Challenge, Padding,
+Padding and box-sizing, Padding Code Challenge, Height and Width, Min/Max Height and Width,
+Height and Width Code Challenge, Box Model, Box Model Code Challenge, Outline,
+Outline Width, Outline Color, Outline Shorthand, Outline Offset, Text Color, Text Alignment, Text Decoration,
+Text Decoration Styles, Text/Text Transformation, Text/Text Spacing, Text\Text Shadow, Text/Text Code Challenge,
+Fonts/Fonts, Fonts/Web Safe Fonts, Fonts/Font Fallbacks, Fonts/Font Style, Fonts/Font Size,
+Fonts/Google Fonts, Fonts/Great Font Pairings, Fonts/Font Property, Fonts/Fonts Code Challenge,
+Icons/Font Awesome, Icons/Bootstrap, Icons/Icons - Google, Icons/ Icons Code Challenge, Links/Styling Links
+Links/Link Buttons, :inks/Links Code Challenge, Lists/Lists, Lists/Lists Code Challenge, Tables/Tables, 
+Tables/Table Size (Width and Height), Tables/Table Alignment, Tables/Table Styling
+, Responsive Tables, Table/Tables Code Challenge, Display/Display, Display/Visibility/Hide, 
+Display/Display Code Challenge, Max-width/Max-width, Max-width/Code Challenge, Position/Static/Relative Position,
+Position/Fixed/Absolute Position, Sticky Positioning, Position/Position Code Challenge, Position Offsets/Offsets,
+Position/Position Offsets Code Challenge, Z-index/Z-index, Z-index/Z-index Code Challenge, Overflow/Overlow,
+Overflow/Overflow X and y, Overlow/Overflow Code Challenge, Float/Float, Float/Clear/Clearfix,
+Float/Float przykłady, Float/Float Code Challenge, Inline-block/Inline-block, Inline-block/Inline-block Code Challenge,
+Align/Center Align, Align/Horizontal Align, Align/Vertical Align, Align/Align Code Challenge, Combinators/Combinators,
+Combinators/Combinators Code Challenge, Pseudo-classes/Pseudo-classes, Pseudo-classes/Interactive,
+Pseudo-classes/Interactive/Pseudo-classes and HTML Classes, Pseudo-classes/Structural, Pseudo-classes/Code Challenge,
+Pseudo-elements/Pseudo-elements, Pseudo-elements/Text, Pseudp-elements/Content, Pseudo-elements/Code Challenge,
+Opacity/Opacity, Opacity/Code Challenge, Navigation Bars/Navbar Intro, Navigation Bars/Vertical Navigation Bar, 
+Navigation Bars/Horizontal Navbar/Fixed Navigation Bar, Dropdowns/Dropdowns, Dropdowns/Advanced Dropdowns,
+Dropdowns/Code Challenge, Image Gallery/Image Gallery, Image Gallery/Code Challenge, Image Sprites/Image Sprites,
+Image Sprites/Code Challenge, Attribute Selectors/Attribute Selectors, Attribute Selectors/Advanced Attr Selectors,
+Attribute Selectors/Code Challenge, Attribute Selectors/Code Challenge, Forms/Style Forms, Forms/Style Input,
+Forms/Input Focus/Icons/Animated Search Input, Forms/Other Form Elements, Forms/Code Challenge, Counters/Counters,
+Counters/Nested Counters, Counters/Code Challenge, Units/Units, Units/Code Challlenge,
+Inheritance/Inheritance, Inheritance/Inheritance, Specificity/Specificity, Specificity/Specificity Hierarchy,
+Specificity/Code challenge, !important Rule/!important, !important/!important Code Challenge,
+Math Functions/Math Functions, Math Functions/Code Challenge, Optimization/Optimization, Optimization/Code Challenge,
+Accessibility/Accessibility, Accessibility/Code Challenge, Website Layout/Website Layout, Webiste Layout/Code Challenge,
+Rounded Corners, Border Images, Backgrounds/Multiple Background, Backgrounds/Background Size, Backgrounds/Background Origin
+Backgrounds/Background Clip, Colors/Colors, Colors/Keywords, Gradients/Gradients, Gradients/Radial Gradients, Gradients/Conic Gradients
+Shadows/Text Shadow, Shadows/Box Shadow, Text Effects/Text Effects, Custom Fonts/Custom Fonts,
+2D Transforms/Translate/Rotate, 2D Transforms/2D Transform Scale/ 2D Transforms/2D Transform Skew / Matrix,
+3D Transforms/3D Transforms, 3D Transforms/Perspective, 3D Transforms/Card Flip, 3D Transforms/3D Carousel,
+Transitions/Transitions, Transtitions/Transitions Timing, Animations, Animations/Animation Timing,
+Animations/Animation Properties, Tooltips/Tooltips, Tooltips/Tooltip Arrows, 
+Image Styling/Image Styling, Image Styling/Image Effects, Image Styling/Image Hover Overlays,
+Image Modal, Image Centering, Image Filters, Image Shapes, object-fit, object-position, Masking/Masking - PNG,
+Masking/Masking - Gradients, Masking/Masking - SVG, Buttons/Styling Buttons, Buttons/Hover Effects, 
+   (tu jestem teraz!)
+
+*/
+
+
+/*
+body {
+    background-color: lightblue;
+}
+*/
+
+
+body {
+    /* background-image: url('cieplewygazowanepiwo.jpg');
+   /* background-repeat: repeat-x;*/
+    /* background-repeat: no-repeat;
+    background-size: cover;    */
+    /*background-position:right top;*/
+    /*background-attachment: fixed;*/
+    /* background-attachment: scroll; */ 
+    /* background: #d9dd00 url("../Obrazki/cieplewygazowanepiwo.jpg") no-repeat center !important; */
+    background: #d9dd00 url("../Obrazki/cieplewygazowanepiwo.jpg") no-repeat center !important; 
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    cursor: wait;
+    margin: 0;
+}
+
+* {
+    text-shadow: 0.1em 0.1em 0.2em rgb(204, 248, 5);
+    box-sizing: border-box;
+}
+
+.box {
+    float: left;
+    width: 33.33%;
+    padding: 50px;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+    border-radius: 10px;
+    /* margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 15px;
+    margin-left: 8px; */
+    margin: 20px 15px 20px 8px;
+}
+
+/* h1 {
+    text-align: right;
+    color: #b58;
+} */
+
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+p.dotted {border-style: dotted; border-width: 10px 25px 5px 30px; border-color: red green blue gray;}
+p.dashed {border-style: dashed;}
+p.solid {border-bottom: 6px solid red; padding: 0px 5px 10px 5px;}
+p.double {border-style: double; border-width: medium; border-color: rgba(0, 128, 0, 0.3);}
+p.groove {border-style: groove; border-color: hsl(0, 66%, 20%);}
+pre.ridge {border: 5px ridge white; padding-top: 5px; padding-bottom: 5px;}
+a.inset {border-style: inset;}
+a.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mix {border-style: dotted dashed solid double;}
+
+#para1 {
+    text-decoration: underline;
+}
+
+.center {
+    text-align: center;
+    color: red;
+}
+
+#plaża {
+    text-align: left;
+    color:hsl(182, 37%, 38%)
+}
+
+div {
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  padding: 25px;
+  box-sizing: border-box;
+  background: rgba(0, 128, 0, 0.3)
+}
+
+img.ex1 {
+    margin-left: inherit;
+}
+
+.div1 {
+    max-width: 500px;
+    padding: 10px;
+    background-color: powderblue;
+}
+
+.div2 {
+    width: 500px;
+    padding: 10px;
+    background-color: powderblue;
+}
+
+.div3 {
+    width: 100%;
+    height: 100%px;
+    padding: 10px;
+    border: 5px solid gray;
+    margin: 0;
+    outline: 3px solid rgb(0, 255, 55);
+    outline-offset: 5px;
+}
+
+.tlogrzyb {
+    background-color: rgba(255, 255, 255, 0.527);
+}
+
+img {
+    vertical-align: bottom;
+}
+
+pre {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    text-indent: 10px;
+    letter-spacing: -2px;
+    line-height: 0.8;
+    word-spacing: 10px;
+    white-space: none;
+}
+
+h1 {
+    /* text-decoration-line: overline;
+    text-decoration-color: #d9dd00; */
+    text-decoration: overline #d9dd00 solid 10px;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 0 0 25px blue, 0 0 5px rgb(22, 2, 2);;
+}
+
+h2 {
+    text-decoration-line: line-through;
+    text-decoration-style: wavy;
+    text-decoration-color: black;
+    text-transform: lowercase;
+}
+
+h3 {
+    text-decoration-line: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 15%;
+    text-transform: capitalize;
+}
+h5 {
+    text-decoration-line: overline underline;
+    text-decoration-color: aqua;
+}
+
+a {
+  text-decoration: none;
+}
+
+.ulnav {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.ulnav li {
+    list-style-type: none; 
+    border-right: 1px solid #bbb;
+}
+
+.ulnav li:last-child {
+    border-right: none;
+}
+
+.linav {
+    float: left;
+}
+
+.linav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    text-decoration: none;
+}
+
+.linav a:hover {
+    background-color: #111111;
+}
+
+.linav a:active {
+    background-color: #04AA6D;
+}
+
+/* @media screen and (max-width: 600px) {
+    .ulnav {display: block;}
+} */
+
+#ppp {
+    font-style: oblique;
+    font-weight: bold;
+    font-variant: small-caps;
+    /* font-size: small; */
+    /* font-size: 16px; */
+    /* font-size: 1.5em; */
+    /* font-size: 1rem; */
+    font-size: 5vw;
+}
+
+table, th, td {
+    border: 1px solid green;
+}
+
+/* span {
+    display: block;
+} */
+
+#panel, .flip {
+    padding: 10px;
+    text-align: center;
+    background-color: aliceblue;
+    color: black;
+    border: solid 1px black;
+    margin: auto;
+    cursor: pointer;
+
+}
+
+#panel {
+    display: none;
+    cursor: auto;
+}
+
+.imgbox {
+    float: left;
+    text-align: center;
+    width: 120px;
+    border: 1px solid gray;
+    margin: 4px;
+    padding: 6px;
+}
+
+.buttoon {
+    width: 100%;
+}
+
+.container5 {
+    position: relative;
+}
+
+.imgszreku {
+    position: absolute;
+    width: 60%;
+    z-index: 2;
+}
+
+.imggalak {
+    position: absolute;
+    z-index: 3;
+}
+
+.imgAlign {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+.imgCenterAlign {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+.imgRightAlign {
+  position: absolute;
+  right: 0px;
+  width: 300px;
+  border: 3px solid green;
+  padding: 10px;
+}
+
+.imgLeftAlign {
+  float: left;
+  width: 300px;
+  border: 3px solid green;
+  padding: 10px;
+}
+
+div p {
+    background-color: #d9dd00;
+}
+
+div > p {
+    background-color: red;
+}
+
+div + p {
+    background-color: rgb(36, 143, 68);
+}
+
+div ~ p {
+  background-color: rgb(118, 116, 231);
+}
+
+input:focus {
+  background-color: yellow;
+}
+
+a.highlight:hover {
+    color: #ff0000;
+    font-size: 50px;
+}
+
+.akapit {
+  display: none;
+  background-color: yellow;
+  padding: 20px;
+}
+
+.klocek:hover p {
+  display: block;
+}
+
+p:first-child {
+    color: blue;
+}
+
+p em:first-child {
+    color: yellow;
+}
+
+p:first-child em {
+  color: green;
+} 
+
+q:lang(no) {
+    quotes: "~" "~";
+}
+
+p::first-line {
+    color: pink;
+}
+
+p::first-letter {
+    color: white;
+    font-variant: small-caps;
+    font-size: 19px;
+}
+
+p.intro::first-letter{
+    color: black;
+    font-size: 200%;
+}
+
+.przed::before {
+    content: url(../Obrazki/maupa.jpeg);
+}
+
+.po::after {
+    content: url(../Obrazki/maupa.jpeg);
+}
+
+::marker { 
+  color: red;
+  font-size: 23px;
+}
+
+::selection {
+  color: red;
+  background: yellow;
+}
+
+/* dialog::backdrop {
+  background-color: lightgreen;
+} */
+
+.aaimg {
+    opacity: 0.5;
+}
+
+.aaimg:hover {
+    opacity: 1.0;
+}
+
+.revaaimg {
+    opacity: 1.0;
+}
+
+.revaaimg:hover {
+    opacity: 0.5;
+}
+
+#ulVerticalNav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 130px;
+    background-color: #f1f1f1;
+    border: 1px solid #555555;
+}
+
+/* #ulVerticalNav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 130px;
+  background-color: #f1f1f1;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+} */
+
+#liVerticalNav a {
+    display: block;
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+#liVerticalNav {
+    text-align: center;
+    border-bottom: 1px solid #555555;
+}
+
+#liVerticalNav:last-child {
+    border-bottom: none;
+}
+
+#liVerticalNav a:active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+#liVerticalNav a:hover:not(:active) {
+    background-color: #555555;
+    color: white;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 130px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+a[target] {
+  border: 5px solid yellow;
+}
+
+a[target="_blank"] {
+  border: 5px solid pink;
+}
+
+[title~="KAPITAN"] {
+  border: 5px solid yellow;
+}
+
+[class|="box"] {
+    border: 5px solid yellow;
+}
+
+[class^="top"] {
+    border: 5px solid yellow;
+}
+
+[class$="test"] {
+    border: 5px solid green;
+}
+
+[class*="te"] {
+    border: 5px solid green;
+}
+
+#div1 {
+  width: 350px;
+  height: 70px;
+  padding: 10px;
+  border: 1px solid #aaaaaa;
+}
+
+[popover] {
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+[popover]::backdrop {
+    background: rgb(0 0 0 / 0.3);
+}
+
+.responsive-form {
+    max-width: 600px;
+    width: 100%;
+    border-radius: 4px;
+    border: 2px solid #04AA6D;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+label {
+    min-width: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+input[type=text], select {
+    min-width: 45%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+textarea {
+    min-width: 45%;
+    height: 150px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+    label,
+    input[type=text],
+    input[type=submit],
+    select, textarea {
+        flex: 100%;
+        min-width: 100%;
+    }
+}
